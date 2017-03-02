@@ -1,7 +1,3 @@
 Welcome to the CircleCI Docs Wiki!
 
-Here, you’ll find resources for writing documentation for CircleCI.
-
-# Table of Contents
-
-- [How To Write 2.0 Docs](https://github.com/circleci/circleci-docs/wiki/How-To-Write-2.0-Docs)
+If you'd like to contribute to the CircleCI please read our [Conributing](https://github.com/circleci/circleci-docs/blob/master/CONTRIBUTING.md) guide.
