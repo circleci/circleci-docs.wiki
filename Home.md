@@ -1,1 +1,1 @@
-- [How to write docs for CircleCI 2.0](https://github.com/circleci/circleci-docs/wiki/How-to-write-docs-for-2.0)
+- [How To Write 2.0 Docs](https://github.com/circleci/circleci-docs/wiki/How-To-Write-2.0-Docs)
