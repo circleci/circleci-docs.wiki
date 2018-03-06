@@ -28,7 +28,7 @@ XYZ provides the abc function in your job/step/workflow. For example, you might 
 
 Another example of an XYZ appears in the CircleCI app as shown in the following screenshot of the abc page: 
 
-![xyz screeshot]( {{ site.baseurl }}/assets/img/docs/xyz_screen.png)
+![xyz screenshot]( {{ site.baseurl }}/assets/img/docs/xyz_screen.png)
 
 Find links to XYZ at the top of the abc page. 
 
