@@ -20,7 +20,7 @@ An issue is **not**:
 
 1. In any document,
 scroll to the bottom of the page
-and click the **Open an issue about this page** link.
+and click the **open an issue about this page** link.
 
 2. In the title field,
 write a brief summary of the issue.
