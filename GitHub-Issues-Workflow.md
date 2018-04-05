@@ -1,6 +1,3 @@
-Opening a GitHub Issue is a great way
-to send us feedback about specific documents.
-
 This page describes the lifecycle of an issue
 and what to expect from the documentation team.
 
