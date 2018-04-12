@@ -57,6 +57,11 @@ Reserve bolding for terms
 that are defined either in the [CircleCI Glossary](https://github.com/circleci/circleci-docs/tree/master/jekyll/_cci2/glossary.md/)
 or on an external site.
 
+## Abbreviations
+
+Do not use the abbreviations "e.g." or "i.e.".
+Instead, use "for example" and "that is", respectively.
+
 ## Word Preferences
 
 As in any language, there are many ways to say things.
