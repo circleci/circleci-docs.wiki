@@ -3,7 +3,7 @@ This document describes style guidelines for CircleCI documentation.
 # Overview
 
 For general technical writing style guidelines,
-see [Technical writing style (https://en.wikiversity.org/wiki/Technical_writing_style).
+see [Technical writing style](https://en.wikiversity.org/wiki/Technical_writing_style).
 
 We also have a short list of guidelines
 that take precedence over the general guide.
