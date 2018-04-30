@@ -73,8 +73,26 @@ Below is a list of CircleCI-specific word preferences.
 When referring to CircleCI as a company or group,
 use "CircleCI" instead of "we".
 
+**NO**: "We have ways of making you talk."
+
+**YES**: "CircleCI has ways of making you talk."
+
 ### Recommending User Actions
 
 When recommending a user action,
 use "consider" instead of "we recommend" or "we suggest".
 Never say "please".
+
+**NO**: "Please take out the trash."
+
+**YES**: "Consider taking out the trash."
+
+### Specifying a Tool
+
+When specifying a tool or way of performing an action,
+use "using" instead of "via".
+The latter is harder on non-English speakers.
+
+**NO**: "Escape via the viaduct."
+
+**YES**: "Escape using the viaduct."
