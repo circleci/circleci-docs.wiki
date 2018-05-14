@@ -61,6 +61,13 @@ or on an external site.
 Do not use the abbreviations "e.g." or "i.e.".
 Instead, use "for example" and "that is", respectively.
 
+## Dashes and Semicolons
+
+Avoid semicolons and dashes (_en_ or _em_)
+to split sentences.
+Instead, add a new sentence,
+or use commas and periods.
+
 ## Word Preferences
 
 As in any language, there are many ways to say things.
