@@ -36,6 +36,8 @@ someone from the CircleCI Documentation team should label the issue
 and directly respond to you.
 We may ask a few questions
 to gain a better understanding of the issue.
+If we do not get a response within three days,
+we may close the issue.
 
 ## Issue Resolution
 
