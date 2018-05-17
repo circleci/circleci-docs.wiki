@@ -6,6 +6,9 @@ Here you'll find documentation **about** documentation, specifically:
 Learn how to file issues
 and understand how they are resolved.
 
+- [GitHub Label Explanations](https://github.com/circleci/circleci-docs/wiki/GitHub-Label-Explanations):
+Learn how we categorize issues and pull requests.
+
 - [New Document Template](https://github.com/circleci/circleci-docs/wiki/New-Document-Template):
 Writing a new document?
 Start here!
