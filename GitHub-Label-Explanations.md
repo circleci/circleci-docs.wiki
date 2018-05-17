@@ -1,7 +1,7 @@
-We use GitHub's labels to categorize both issues and pull requests.
-The labels are designed
-to be mutually exclusive;
-ideally, an issue should have only one label.
+This page defines the labels we use
+to categorize issues and pull requests within this repository.
+
+# The Labels
 
 **Bug**:
 A technical problem with the documentation site itself.
