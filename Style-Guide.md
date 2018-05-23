@@ -53,6 +53,25 @@ For ease of reviewing,
 use **inline** links instead of **reference** links.
 Refer to the [Link section](https://daringfireball.net/projects/markdown/syntax#link) of the Markdown documentation for more details.
 
+## Lists
+
+Use numbered lists for steps.
+For all other lists, use normal bullets.
+
+**NO**:
+
+There are two kinds of people:
+
+    1. Dog people.
+    2. Cat people.
+
+**YES**:
+
+There are two kinds of people:
+
+    - Dog people.
+    - Cat people.
+
 ## Tables
 
 When creating tables,
