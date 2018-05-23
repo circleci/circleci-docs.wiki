@@ -14,6 +14,13 @@ To keep the emphasis on prose,
 use markdown instead of plain HTML.
 Refer to the [Markdown documentation](https://daringfireball.net/projects/markdown/syntax) for more details.
 
+## Titles
+
+Titles should begin with an action verb.
+
+**NO**: "Cats"
+**YES**: "Grooming Cats"
+
 ## Headings
 
 Since Jekyll automatically turns titles into h1 headings,
