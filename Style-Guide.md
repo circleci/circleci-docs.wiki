@@ -14,19 +14,6 @@ To keep the emphasis on prose,
 use markdown instead of plain HTML.
 Refer to the [Markdown documentation](https://daringfireball.net/projects/markdown/syntax) for more details.
 
-## Tables
-
-When creating tables,
-add the following inline attribute
-for improved borders between rows and columns:
-
-```
-Key | Required | Type | Description
-----|-----------|------|------------
-version | Y | String | Should currently be `2`
-{: class="table table-striped"}
-```
-
 ## Links
 
 Links should explicitly name the document or section
@@ -49,6 +36,19 @@ This should look like:
 For ease of reviewing,
 use **inline** links instead of **reference** links.
 Refer to the [Link section](https://daringfireball.net/projects/markdown/syntax#link) of the Markdown documentation for more details.
+
+## Tables
+
+When creating tables,
+add the following inline attribute
+for improved borders between rows and columns:
+
+```
+Key | Required | Type | Description
+----|-----------|------|------------
+version | Y | String | Should currently be `2`
+{: class="table table-striped"}
+```
 
 ## Bold and Terms
 
