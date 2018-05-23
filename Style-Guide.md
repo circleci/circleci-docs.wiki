@@ -62,15 +62,15 @@ For all other lists, use normal bullets.
 
 There are two kinds of people:
 
-    1. Dog people.
-    2. Cat people.
+  1. Dog people.
+  2. Cat people.
 
 **YES**:
 
 There are two kinds of people:
 
-    - Dog people.
-    - Cat people.
+  - Dog people.
+  - Cat people.
 
 ## Tables
 
