@@ -14,6 +14,14 @@ To keep the emphasis on prose,
 use markdown instead of plain HTML.
 Refer to the [Markdown documentation](https://daringfireball.net/projects/markdown/syntax) for more details.
 
+## Headings
+
+Since Jekyll automatically turns titles into h1 headings,
+only use h2 - h6.
+
+Headings should not be questions
+unless in an FAQ.
+
 ## Links
 
 Links should explicitly name the document or section
