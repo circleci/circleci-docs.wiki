@@ -102,3 +102,17 @@ The latter is harder on non-English speakers.
 **NO**: "Escape via the viaduct."
 
 **YES**: "Escape using the viaduct."
+
+### Once Upon a Time
+
+Do not use the word "once".
+It is colloquial
+and can be confused for "one time".
+
+**NO**:
+"Once you see it,
+you cannot unsee it."
+
+**YES**:
+"After you see it,
+you cannot unsee it."
