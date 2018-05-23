@@ -19,6 +19,7 @@ Refer to the [Markdown documentation](https://daringfireball.net/projects/markdo
 Titles should begin with an action verb.
 
 **NO**: "Cats"
+
 **YES**: "Grooming Cats"
 
 ## Headings
