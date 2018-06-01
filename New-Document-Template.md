@@ -31,6 +31,8 @@ order: 70
 ---
 ```
 
+# Document Title
+
 *[Basics]({{ site.baseurl }}/2.0/basics/) > Storing XYZ*
 
 This document describes how to work with XYZ in the following sections:
