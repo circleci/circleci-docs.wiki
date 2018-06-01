@@ -2,6 +2,24 @@ Welcome to the CircleCI Docs Wiki!
 
 If you'd like to contribute to the CircleCI Docs, please read our [Contributing](https://github.com/circleci/circleci-docs/blob/master/CONTRIBUTING.md) guide. Below is a template for a new markdown (.md) document that follows our basic content model:
 
+# Frontmatter
+
+Every document begins with [Jekyll frontmatter](https://jekyllrb.com/docs/frontmatter/).
+There are six variables that you should set:
+
+- `layout`: The layout file the document should use.
+Available layouts are located in the `_layouts` directory.
+Use `classic-docs` unless you have a good reason not to.
+- `title`: The title of the document.
+This will automatically be made an h1 heading.
+- `short-title`: An abbreviated title for use in sidebars.
+Not currently in use.
+- `description`: A [meta description](https://moz.com/learn/seo/meta-description)
+that provides a concise summary of the document.
+- `categories`: One or more categories chosen from the `categories.yml` file for use in sidebars.
+Not currently in use.
+- `order`: Relative ordering for use in sidebars.
+Not currently in use.
 ```
 ---
 layout: classic-docs
