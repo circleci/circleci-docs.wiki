@@ -57,6 +57,7 @@ Refer to the [Link section](https://daringfireball.net/projects/markdown/syntax#
 
 Use numbered lists for steps.
 For all other lists, use normal bullets.
+Always capitalize the first word in each item.
 
 **NO**:
 
