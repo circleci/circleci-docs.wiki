@@ -8,7 +8,7 @@ An issue is something that is:
 - incorrect
 - outdated
 - inconsistent
-- confusing
+- unclear
 - a typo
 
 An issue is **not**:
