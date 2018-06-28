@@ -10,6 +10,7 @@ An issue is something that is:
 - inconsistent
 - unclear
 - a typo
+- a bug
 
 An issue is **not**:
 - a feature request
