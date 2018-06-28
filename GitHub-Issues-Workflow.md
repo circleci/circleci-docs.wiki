@@ -14,7 +14,7 @@ An issue is something that is:
 An issue is **not**:
 - a feature request
 - a question
-- a doggo
+- a support request
 
 ## Issue Creation
 
