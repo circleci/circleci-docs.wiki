@@ -9,12 +9,12 @@ An issue is something that is:
 - incorrect
 - inconsistent
 - unclear
+- a grammatical error
 - a typo
 
 An issue is **not**:
-- a feature request
-- a support request
-- a question
+- a CircleCI feature request
+- a support request or question
 
 ## Issue Creation
 
