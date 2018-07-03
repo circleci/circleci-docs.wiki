@@ -4,18 +4,17 @@ and what to expect from the documentation team.
 ## What is an Issue?
 
 An issue is something that is:
+- a bug
 - undocumented
 - incorrect
-- outdated
 - inconsistent
 - unclear
 - a typo
-- a bug
 
 An issue is **not**:
 - a feature request
-- a question
 - a support request
+- a question
 
 ## Issue Creation
 
