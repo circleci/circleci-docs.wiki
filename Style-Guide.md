@@ -110,6 +110,16 @@ As in any language, there are many ways to say things.
 This is usually liberating but, in documentation, consistency rules.
 Below is a list of CircleCI-specific word preferences.
 
+### & So On
+
+Do not use ampersands (&) as a substitute for the word "and".
+The ampersand is used in logical notation
+for the binary operator _AND_.
+
+**NO**: "Jack & Jill went up the hill."
+
+**YES**: "Jack and Jill went up the hill."
+
 ### Referencing CircleCI
 
 When referring to CircleCI as a company or group,
