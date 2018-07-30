@@ -30,6 +30,9 @@ only use h2 - h6.
 Headings should not be questions
 unless in an FAQ.
 
+When referencing headings in prose,
+do not use quotes.
+
 ## Links
 
 Links should explicitly name the document or section
@@ -43,7 +46,7 @@ to which they are linking.
 
 Links to other CircleCI documentation should use Liquid filters
 to prepend the `baseurl` value.
-This should look like:
+This looks like:
 
 [Adding Environment Variables]({{ site.baseurl }}/2.0/env-vars/#adding-environment-variables).
 
@@ -110,7 +113,7 @@ As in any language, there are many ways to say things.
 This is usually liberating but, in documentation, consistency rules.
 Below is a list of CircleCI-specific word preferences.
 
-### & So On
+### Ampersands
 
 Do not use ampersands (&) as a substitute for the word "and".
 The ampersand is used in logical notation
