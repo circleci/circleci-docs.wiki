@@ -11,8 +11,8 @@ that take precedence over the general guide.
 ## Markdown
 
 To keep the emphasis on prose,
-use markdown instead of plain HTML.
-Refer to the [Markdown documentation](https://daringfireball.net/projects/markdown/syntax) for more details.
+use markdown or asciidoc instead of plain HTML.
+Refer to the [Markdown documentation](https://daringfireball.net/projects/markdown/syntax) or [Asciidoctor user guide](https://asciidoctor.org/docs/user-manual/) for more details.
 
 ## Titles
 
@@ -110,7 +110,7 @@ or use commas and periods.
 ## Word Preferences
 
 As in any language, there are many ways to say things.
-This is usually liberating but, in documentation, consistency rules.
+This is usually liberating, but, in documentation, consistency rules.
 Below is a list of CircleCI-specific word preferences.
 
 ### Ampersands
@@ -165,3 +165,7 @@ you cannot unsee it."
 **YES**:
 "After you see it,
 you cannot unsee it."
+
+### Don't Whitelist
+
+Do not use the terms Whitelist/Blacklist. Instead say Safelist/Blocklist.
