@@ -20,7 +20,7 @@ Titles should begin with an action verb.
 
 **NO**: "Cats"
 
-**YES**: "Grooming Cats"
+**YES**: "Grooming cats"
 
 ## Headings
 
@@ -32,6 +32,8 @@ unless in an FAQ.
 
 When referencing headings in prose,
 do not use quotes.
+
+Use sentence case for all headings.
 
 ## Links
 
