@@ -44,7 +44,7 @@ to which they are linking.
 
 **YES**: Refer to the [Adding Project-Level Environment Variables](https://circleci.com/docs/2.0/env-vars/#adding-project-level-environment-variables) section of the Environment Variables document.
 
-### Relative Links
+### Relative links
 
 Links to other CircleCI documentation should use Liquid filters
 to prepend the `baseurl` value.
@@ -52,7 +52,7 @@ This looks like:
 
 [Adding Environment Variables]({{ site.baseurl }}/2.0/env-vars/#adding-environment-variables).
 
-### Reference Links
+### Reference links
 
 For ease of reviewing,
 use **inline** links instead of **reference** links.
@@ -91,7 +91,7 @@ version | Y | String | Should currently be `2`
 {: class="table table-striped"}
 ```
 
-## Bold and Terms
+## Bold and terms
 
 Reserve bolding for terms
 that are defined either in the [CircleCI Glossary](https://github.com/circleci/circleci-docs/tree/master/jekyll/_cci2/glossary.md/)
@@ -102,14 +102,14 @@ or on an external site.
 Do not use the abbreviations "e.g." or "i.e.".
 Instead, use "for example" and "that is", respectively.
 
-## Dashes and Semicolons
+## Dashes and semicolons
 
 Avoid semicolons and dashes (_en_ or _em_)
 to split sentences.
 Instead, add a new sentence,
 or use commas and periods.
 
-## Word Preferences
+## Word preferences
 
 As in any language, there are many ways to say things.
 This is usually liberating, but, in documentation, consistency rules.
@@ -134,7 +134,7 @@ use "CircleCI" instead of "we".
 
 **YES**: "CircleCI has ways of making you talk."
 
-### Recommending User Actions
+### Recommending user actions
 
 When recommending a user action,
 use "consider" instead of "we recommend" or "we suggest".
@@ -144,7 +144,7 @@ Never say "please".
 
 **YES**: "Consider taking out the trash."
 
-### Specifying a Tool
+### Specifying a tool
 
 When specifying a tool or way of performing an action,
 use "using" instead of "via".
@@ -154,7 +154,7 @@ The latter is harder on non-English speakers.
 
 **YES**: "Escape using the viaduct."
 
-### Once Upon a Time
+### Once upon a time
 
 Do not use the word "once".
 It is colloquial
@@ -168,6 +168,6 @@ you cannot unsee it."
 "After you see it,
 you cannot unsee it."
 
-### Don't Whitelist
+### Don't whitelist
 
 Do not use the terms Whitelist/Blacklist. Instead say Safelist/Blocklist.
