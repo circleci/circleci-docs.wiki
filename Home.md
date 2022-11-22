@@ -8,7 +8,7 @@ Learn how to file issues and understand how they are resolved.
 - [New Document Template](https://github.com/circleci/circleci-docs/wiki/New-Document-Template):
 Writing a new document? Start here!
 
-- [Style Guide](https://github.com/circleci/circleci-docs/wiki/Style-Guide):
+- [Style Guide](https://circleci.com/docs/style/style-guide-overview/):
 Understand our style preferences so you don't get nitpicked in reviews!
 
 - [API Reference Guide](https://github.com/circleci/circleci-docs/blob/master/src-api/source/index.html.md):
